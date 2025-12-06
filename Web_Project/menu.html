@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant | Menu</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="logo">FlavorHub</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html" class="active">Menu</a></li>
+            <li><a href="order.html">Order</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="menu-section">
+        <h2 class="section-title">Our Menu</h2>
+
+        <div class="filters">
+            <button onclick="filterMenu('all')">All</button>
+            <button onclick="filterMenu('burger')">Burgers</button>
+            <button onclick="filterMenu('pizza')">Pizza</button>
+            <button onclick="filterMenu('drinks')">Drinks</button>
+        </div>
+
+        <div class="menu-grid">
+
+            <div class="card burger">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" />
+                <h3>Cheese Burger</h3>
+                <p>Hot & Juicy</p>
+                <span>$8</span>
+            </div>
+
+            <div class="card pizza">
+                <img src="https://images.unsplash.com/photo-1601924928585-69a9a2f8a7f8" />
+                <h3>Italian Pizza</h3>
+                <p>Thin Crust</p>
+                <span>$12</span>
+            </div>
+
+            <div class="card drinks">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e" />
+                <h3>Fresh Lemonade</h3>
+                <p>Cold & Fresh</p>
+                <span>$5</span>
+            </div>
+
+            <div class="card burger">
+                <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433b" />
+                <h3>Double Beef Burger</h3>
+                <p>Big – Bold – Wild</p>
+                <span>$11</span>
+            </div>
+
+            <div class="card pizza">
+                <img src="https://images.unsplash.com/photo-1594007654729-e2eabfc9f7d2" />
+                <h3>Pepperoni Pizza</h3>
+                <p>Extra Cheese</p>
+                <span>$14</span>
+            </div>
+
+            <div class="card drinks">
+                <img src="https://images.unsplash.com/photo-1510626176961-4b57d4fbad03" />
+                <h3>Strawberry Shake</h3>
+                <p>Sweet & Smooth</p>
+                <span>$6</span>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

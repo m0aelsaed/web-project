@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurant | Order</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <div class="logo">FlavorHub</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="order.html" class="active">Order</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="order-section">
+        <h2 class="section-title">Place Your Order</h2>
+
+        <div class="order-container">
+
+            <div class="order-items">
+
+                <div class="order-card">
+                    <img src="https://images.unsplash.com/photo-1550547660-d9450f859349" />
+                    <h3>Cheese Burger</h3>
+                    <p>$8</p>
+                    <button onclick="addToCart('Cheese Burger', 8)">Add</button>
+                </div>
+
+                <div class="order-card">
+                    <img src="https://images.unsplash.com/photo-1601924928585-69a9a2f8a7f8" />
+                    <h3>Italian Pizza</h3>
+                    <p>$12</p>
+                    <button onclick="addToCart('Italian Pizza', 12)">Add</button>
+                </div>
+
+                <div class="order-card">
+                    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e" />
+                    <h3>Fresh Lemonade</h3>
+                    <p>$5</p>
+                    <button onclick="addToCart('Fresh Lemonade', 5)">Add</button>
+                </div>
+
+            </div>
+
+            <div class="cart-box">
+                <h3>Your Cart</h3>
+                <div id="cart-list"></div>
+
+                <h3>Total: $<span id="total">0</span></h3>
+
+                <button id="confirm-btn" onclick="confirmOrder()">Confirm Order</button>
+            </div>
+
+        </div>
+
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
